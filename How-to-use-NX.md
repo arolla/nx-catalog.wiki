@@ -1,6 +1,6 @@
 ## Welcome to the nx-catalog wiki!
 
-### How to init the monorepo with nx:
+### How to init the monorepo with nx: [nx](https://nx.dev/getting-started/intro)
 
 `yarn global add nx@latest`
 `npx nx@latest init`
@@ -8,7 +8,7 @@
 `yarn create nx-workspace`
 `cd .\nx-arolla-catalog\`
 
-### Add the different plugins
+### Add the different plugins : [nx plugins](https://nx.dev/community#plugin-directory)
 
 `yarn add @nx/angular:app`
 `yarn add @nx/angular`
@@ -16,7 +16,7 @@
 `yarn add @nx/storybook`
 `yarn add @nx-plus/vue`
 
-### Create apps (UI)
+### Create apps (UI): [generators](https://nx.dev/packages/nx/documents/generate)
 
 `nx generate @nx/angular:app angular-book`
 `nx generate @nx/react:app react-book`
