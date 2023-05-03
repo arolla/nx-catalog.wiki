@@ -5,9 +5,6 @@
 `yarn global add nx@latest`
 `npx nx@latest init`
 
-`yarn create nx-workspace`
-`cd .\nx-arolla-catalog\`
-
 ### Add the different plugins : [nx plugins](https://nx.dev/community#plugin-directory)
 
 `yarn add @nx/angular:app`
